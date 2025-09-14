@@ -1,0 +1,330 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\car rental\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\views\\car\\addnewcar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\views\\car\\addnewcar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\views\\car\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\views\\car\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\dtos\\carcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\dtos\\carcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\viewmodel\\cardetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\viewmodel\\cardetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\viewmodel\\cardisplayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\viewmodel\\cardisplayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\viewmodel\\carlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\viewmodel\\carlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\viewmodel\\careditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\viewmodel\\careditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\viewmodel\\carcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\viewmodel\\carcreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\repositories\\carrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\repositories\\carrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\interfaces\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\interfaces\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\interfaces\\icarrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\interfaces\\icarrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\mapping\\carmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\mapping\\carmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\dtos\\cardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\dtos\\cardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|z:\\car rental\\car rental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFED5D36-E1EF-4DD6-B74B-363909D70FF4}|car rental\\car rental.csproj|solutionrelative:car rental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddNewCar.cshtml",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Views\\Car\\AddNewCar.cshtml",
+              "RelativeDocumentMoniker": "car rental\\Views\\Car\\AddNewCar.cshtml",
+              "ToolTip": "Z:\\car rental\\car rental\\Views\\Car\\AddNewCar.cshtml",
+              "RelativeToolTip": "car rental\\Views\\Car\\AddNewCar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T10:02:31.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Views\\Car\\Index.cshtml",
+              "RelativeDocumentMoniker": "car rental\\Views\\Car\\Index.cshtml",
+              "ToolTip": "Z:\\car rental\\car rental\\Views\\Car\\Index.cshtml",
+              "RelativeToolTip": "car rental\\Views\\Car\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T09:31:36.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarDetailsViewModel.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\ViewModel\\CarDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "car rental\\ViewModel\\CarDetailsViewModel.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\ViewModel\\CarDetailsViewModel.cs",
+              "RelativeToolTip": "car rental\\ViewModel\\CarDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:24:10.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Car.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "car rental\\Models\\Car.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Models\\Car.cs",
+              "RelativeToolTip": "car rental\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:15:51.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarCreateDto.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\DTOS\\CarCreateDto.cs",
+              "RelativeDocumentMoniker": "car rental\\DTOS\\CarCreateDto.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\DTOS\\CarCreateDto.cs",
+              "RelativeToolTip": "car rental\\DTOS\\CarCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:14:54.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CarDisplayViewModel.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\ViewModel\\CarDisplayViewModel.cs",
+              "RelativeDocumentMoniker": "car rental\\ViewModel\\CarDisplayViewModel.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\ViewModel\\CarDisplayViewModel.cs",
+              "RelativeToolTip": "car rental\\ViewModel\\CarDisplayViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:23:47.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarListViewModel.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\ViewModel\\CarListViewModel.cs",
+              "RelativeDocumentMoniker": "car rental\\ViewModel\\CarListViewModel.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\ViewModel\\CarListViewModel.cs",
+              "RelativeToolTip": "car rental\\ViewModel\\CarListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:23:02.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarEditViewModel.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\ViewModel\\CarEditViewModel.cs",
+              "RelativeDocumentMoniker": "car rental\\ViewModel\\CarEditViewModel.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\ViewModel\\CarEditViewModel.cs",
+              "RelativeToolTip": "car rental\\ViewModel\\CarEditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:22:16.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CarCreateViewModel.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\ViewModel\\CarCreateViewModel.cs",
+              "RelativeDocumentMoniker": "car rental\\ViewModel\\CarCreateViewModel.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\ViewModel\\CarCreateViewModel.cs",
+              "RelativeToolTip": "car rental\\ViewModel\\CarCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:21:37.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CarService.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Services\\CarService.cs",
+              "RelativeDocumentMoniker": "car rental\\Services\\CarService.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Services\\CarService.cs",
+              "RelativeToolTip": "car rental\\Services\\CarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:20:59.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CarRepositories.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Repositories\\CarRepositories.cs",
+              "RelativeDocumentMoniker": "car rental\\Repositories\\CarRepositories.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Repositories\\CarRepositories.cs",
+              "RelativeToolTip": "car rental\\Repositories\\CarRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:20:29.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUnitofWork.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Interfaces\\IUnitofWork.cs",
+              "RelativeDocumentMoniker": "car rental\\Interfaces\\IUnitofWork.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Interfaces\\IUnitofWork.cs",
+              "RelativeToolTip": "car rental\\Interfaces\\IUnitofWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:19:52.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICarService.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Interfaces\\ICarService.cs",
+              "RelativeDocumentMoniker": "car rental\\Interfaces\\ICarService.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Interfaces\\ICarService.cs",
+              "RelativeToolTip": "car rental\\Interfaces\\ICarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:19:27.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICarRepositories.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Interfaces\\ICarRepositories.cs",
+              "RelativeDocumentMoniker": "car rental\\Interfaces\\ICarRepositories.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Interfaces\\ICarRepositories.cs",
+              "RelativeToolTip": "car rental\\Interfaces\\ICarRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:19:04.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CarMappingProfile.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Mapping\\CarMappingProfile.cs",
+              "RelativeDocumentMoniker": "car rental\\Mapping\\CarMappingProfile.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Mapping\\CarMappingProfile.cs",
+              "RelativeToolTip": "car rental\\Mapping\\CarMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:15:37.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CarDto.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\DTOS\\CarDto.cs",
+              "RelativeDocumentMoniker": "car rental\\DTOS\\CarDto.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\DTOS\\CarDto.cs",
+              "RelativeToolTip": "car rental\\DTOS\\CarDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:14:28.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\DATA\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "car rental\\DATA\\ApplicationDbContext.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\DATA\\ApplicationDbContext.cs",
+              "RelativeToolTip": "car rental\\DATA\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:14:05.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CarController.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Controllers\\CarController.cs",
+              "RelativeDocumentMoniker": "car rental\\Controllers\\CarController.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Controllers\\CarController.cs",
+              "RelativeToolTip": "car rental\\Controllers\\CarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:13:25.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\car rental\\car rental\\Program.cs",
+              "RelativeDocumentMoniker": "car rental\\Program.cs",
+              "ToolTip": "Z:\\car rental\\car rental\\Program.cs",
+              "RelativeToolTip": "car rental\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T08:38:20.054Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

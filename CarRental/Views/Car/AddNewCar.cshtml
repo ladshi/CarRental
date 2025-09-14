@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Add New Car";
+}
+
+<div class="container">
+    <h2>Add New Car</h2>
+
+    <!-- Form starts here -->
+    <form asp-action="Create" method="post">
+
+        <!-- Brand Input -->
+        <div class="form-group mb-3">
+            <label asp-for="Brand" class="form-label">Brand:</label>
+            <input asp-for="Brand" class="form-control" placeholder="Enter car brand" />
+            <span asp-validation-for="Brand" class="text-danger"></span>
+        </div>
+
+        <!-- Model Input -->
+        <div class="form-group mb-3">
+            <label asp-for="Model" class="form-label">Model:</label>
+            <input asp-for="Model" class="form-control" placeholder="Enter car model" />
+            <span asp-validation-for="Model" class="text-danger"></span>
+        </div>
+
+        <!-- Year Input -->
+        <div class="form-group mb-3">
+            <label asp-for="Year" class="form-label">Year:</label>
+            <input asp-for="Year" class="form-control" type="number" min="1900" max="2030" />
+            <span asp-validation-for="Year" class="text-danger"></span>
+        </div>
+
+        <!-- Color Input -->
+        <div class="form-group mb-3">
+            <label asp-for="Color" class="form-label">Color:</label>
+            <input asp-for="Color" class="form-control" placeholder="Enter car color" />
+            <span asp-validation-for="Color" class="text-danger"></span>
+        </div>
+
+        <!-- Price Input -->
+        <div class="form-group mb-3">
+            <label asp-for="Price" class="form-label">Price:</label>
+            <input asp-for="Price" class="form-control" type="number" step="0.01" min="0" />
+            <span asp-validation-for="Price" class="text-danger"></span>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="btn btn-primary">Add Car</button>
+
+        <!-- Cancel Button -->
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+
+    </form>
+</div>
+}
